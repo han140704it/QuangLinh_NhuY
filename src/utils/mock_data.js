@@ -17,7 +17,7 @@ export const WEDDING_DATA = {
         bankName: "Ngân hàng MB",
         accountNumber: "28927336868",
         accountName: "Nguyễn Quang Linh",
-        qrCode: "/assets/account/1.png" 
+        qrCode: "/assets/account/1.jpg" 
     },
     couple:{
         brideName: "Nguyễn Như Ý",
